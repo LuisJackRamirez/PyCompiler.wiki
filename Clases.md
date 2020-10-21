@@ -28,6 +28,7 @@ El conjunto de nodos en todo el autómata.
 Conjunto de estados que definen el final del análisis.
 ### Identificador del AFN (IdAFN)
 ## Métodos
-AFN crearBásico (char c) Crear un autómata sencillo
+# AFN crearBásico (char c)
+Crear un autómata sencillo
 
 # Autómata Finito Determinista (AFD)
